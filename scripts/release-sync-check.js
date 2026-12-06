@@ -58,9 +58,9 @@ function latestUpstreamRelease() {
     'api',
     `repos/${UPSTREAM_REPO}/releases`,
     '--jq',
-    '[.[] | select(.draft == false)] | sort_by(.published_at) | reverse | .[0]',
+    '[.[] | select(.draft == false) | select(.tag_name | test("^agent-client-v"))] | sort_by(.published_at) | reverse | .[0]',
   )
-  if (!json) throw new Error(`no releases found on ${UPSTREAM_REPO}`)
+  if (!json) throw new Error(`no agent-client release found on ${UPSTREAM_REPO}`)
   return JSON.parse(json)
 }
 
