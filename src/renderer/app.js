@@ -166,6 +166,8 @@ const RESTOCK_ITEMS = {
     'floating_eye_meat',
     'lembas_wafer',
     'chicken_rice',
+    'inn_soup',
+    'maid_soup',
     'chicken_curry',
     'fried_rice',
     'vegetable_rice',
