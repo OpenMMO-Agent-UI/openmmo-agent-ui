@@ -71,9 +71,10 @@
     190,
     195,
     198,
-    199
+    199,
+    202
   ],
-  "fallbackProtocol": 198,
-  "pinnedProtocol": 199,
+  "fallbackProtocol": 199,
+  "pinnedProtocol": 202,
   "pinnedLayout": "e8acc2d517c9767e"
 }
