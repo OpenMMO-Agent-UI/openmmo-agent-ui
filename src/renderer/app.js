@@ -145,6 +145,7 @@ const DUNGEONS = [
   { id: 'shadow_guild', name: 'Shadow Guild', floors: 25 },
   { id: 'blackvein_mine', name: 'Blackvein Mine', floors: 25 },
   { id: 'stone_garden', name: 'Garden of Stone', floors: 30 },
+  { id: 'bone_ossuary', name: 'Bone Ossuary', floors: 20 },
 ]
 
 /// What a town trip may restock, by category — the game's fixed item list
