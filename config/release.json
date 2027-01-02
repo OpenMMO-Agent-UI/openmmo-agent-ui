@@ -78,9 +78,10 @@
     211,
     212,
     214,
-    216
+    216,
+    218
   ],
-  "fallbackProtocol": 214,
-  "pinnedProtocol": 216,
+  "fallbackProtocol": 216,
+  "pinnedProtocol": 218,
   "pinnedLayout": "afb2e3995e926395"
 }
